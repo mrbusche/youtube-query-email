@@ -4,7 +4,7 @@ version = "1.0.0"
 requires-python = ">=3.14"
 dependencies = [
     "google-api-python-client==2.204.1",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
     "pytz==2026.6",
     "ruff==0.17.8",
 ]
